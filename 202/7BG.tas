@@ -140,7 +140,7 @@ EndStunPause
 #lvl_e-02
 Read,../7B,lvl_e-02,Spinner_e-03
 
-#lvl_e-03 (1)
+#lvl_e-03
 
 #Spinner_e-03
    1
@@ -148,11 +148,11 @@ Read,../7B,lvl_e-02,Spinner_e-03
 
 Read,../7B,end_cycle_e-03,Spinner_CP-09
 
-#lvl_g-01 (1)
+#lvl_g-01
 #CP-10
 
 #Spinner_CP-09
-   2,D
+   0,D
 #end_cycle_CP-09
 Read,../7B,end_cycle_CP-09,CP-09
 
@@ -163,22 +163,23 @@ Read,../7B,end_cycle_CP-09,CP-09
    2,L,D
    7,L,D,J
    5,L
-   4,L,D,X
 StunPause
-   9,L,D,J
-SkipInput,2
+SkipInput,3
+  13,L,D,J,X
+EndStunPause
    2,L,D,J
    1,J
    2,L,J
+StunPause
    6,L,D,J
    2,L
 EndStunPause
 
 Read,../7B,7BG2,7BG3
 
-#lvl_g-03 (1)
+#lvl_g-03
    1,S
    1,U,J
    1,O
   31
-FileTime: 4:43.424(16672)
+FileTime: 4:43.203(16659)
