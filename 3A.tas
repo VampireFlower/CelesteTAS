@@ -397,14 +397,14 @@ console load 3
    3,L,D
    2,D
    1,R
-   3,R,D
+   5,R,D
    1,R,J
    2,J
   15,L,D,X
   15,D,C
-  32,R,D
+  30,R,D
    1,R,D,J
-   2
+   1
   14,R,D,X
    1,L,J
   14,L,D,X
@@ -1788,4 +1788,4 @@ EndRepeat
    1,S
    1,D,J
   18
-ChapterTime: 3:13.273(11369)
+ChapterTime: 3:13.256(11368)
