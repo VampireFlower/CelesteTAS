@@ -2076,13 +2076,11 @@ console load 7
   40
 
 #lvl_e-11 (0)
-   5,R
-  23,R,J
-   1,J
+  10,L,J
+   5,L
+  13,R,J
    1,K
-   1,J
-   2,R,J
-   1,J
+   4,R,J
   18,R,K
   15,U,X
    4,R
@@ -2415,7 +2413,7 @@ console load 7
   14,R,U,X
    4,R,J,G
 #Spinner cycle
-   0
+   1
 #-------------
   58,R,C
    9,R,D,X
