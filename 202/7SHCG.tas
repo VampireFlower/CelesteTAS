@@ -9,10 +9,10 @@ console load 7
 
 #lvl_a-00
 ## don't collect a-02b berry
-#Read,../7A,lvl_a-00,lvl_a-03
-#Read,../7S,lvl_a-03,lvl_a-06
+Read,../7A,lvl_a-00,lvl_a-03
+Read,../7S,lvl_a-03,lvl_a-06
 ## collect a-02b berry
-Read,../7S,lvl_a-00,lvl_a-06
+#Read,../7S,lvl_a-00,lvl_a-06
 ##
 
 #lvl_a-06
@@ -86,7 +86,7 @@ Read,../7HC,lvl_e-00b,lvl_e-03
 #lvl_e-03
 Read,../7A,lvl_e-03,lvl_f-00
 
-#lvl_f-00 (0)
+#lvl_f-00
   78
   15,L,U,X
   10,L,C
@@ -102,4 +102,4 @@ Read,../7A,lvl_e-03,lvl_f-00
 
 #lvl_f-01
 Read,../7SHC,lvl_f-01
-FileTime: 9:13.758(32574)
+FileTime: 9:07.553(32209)
