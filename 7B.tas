@@ -346,23 +346,22 @@ console hard 7
    1,R
    2
    2,R
-  40,R,D
-  29,R,X
-  15,R,V
-   1,R,J,G
-   3,L,J
-   1,R,K,G
+  43,R,D
+  19,R,X
+   7
+   5,R,X
+   1,L
+  10,J,G
    7,R
-   7,R,Z
+   8,R,Z
    1,R,J
-   7,R
+   6,R
+   1,R,J
   40
-
 #lvl_b-03
-   1,R,J
   14,R,D,X
    1,R,J
-   9,R
+  10,R
   53,R
    5
   14,G
@@ -1904,4 +1903,4 @@ EndRepeat
   10,R
   15,L
    5,R
-FileTime: 4:40.330(16490)
+FileTime: 4:40.279(16487)
