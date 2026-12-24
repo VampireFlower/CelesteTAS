@@ -172,7 +172,8 @@ console load 7
    1
   13,R
   10,L,D,X
-   5,R,J
+   1,R,J
+   4,R,J
   15,R,D,X
   14,R,Z
    1,R,J
@@ -185,16 +186,14 @@ console load 7
    1,R
   14,R,D,X
   20,R,J
-  15,R,U,X
-   1,R
+  16,R,U,X
   14,U,Z
-   1,J
-   1,R
+   2,J
    6,L,U,X
-  13,R
+  13
   15,U,X
    2,R
-   3,R,J
+   3,J
    9,L,J
    1,J
    9,L,J
@@ -809,17 +808,14 @@ console load 7
 #lvl_c-00
   76
 #1000M
-   4,D,X
-   8,R,J
-   1,R
-   1,R,J
-   2,R
-   2,R,J
-  15,R,U,X
+   4,Z
+   7,R,J
+  17,R,K,G
+   2,R,J,G
   20,R,C
    4,R,J
-   6,R,K
-   7,R
+   7,R,K
+   6,R
   28,R,X
    4,R,J
    1,R,K
@@ -1511,13 +1507,16 @@ console load 7
    1,R,J
    5,R
   15,R,D,C
-  10,R,J
+  12,R,J
    5,R
-  14,R,J
-   2,R,K
-  14,U,V
-   3,L,K
-  14,U,C
+   6,R,J
+   1,R
+   2,R,J
+   1,R
+  14,R,U,Z
+   1,J
+  14,U,X
+   5,L,J
   40
 
 #lvl_d-06 (0)
@@ -2413,7 +2412,7 @@ console load 7
   14,R,U,X
    4,R,J,G
 #Spinner cycle
-   1
+   2
 #-------------
   58,R,C
    9,R,D,X
@@ -3937,4 +3936,5 @@ AnalogMode,Ignore
    1,S
    1,D,J
   18
+
 ChapterTime: 8:46.728(30984)
