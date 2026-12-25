@@ -109,7 +109,13 @@ Read,../7A,lvl_a-01,lvl_b-02
 Read,../7S,lvl_b-03 (1),lvl_b-06
 
 #lvl_b-06
-Read,../7A,lvl_b-06,lvl_c-06
+## collect b-09 berry
+Read,../7A,lvl_b-06,lvl_b-09
+Read,../7S,lvl_b-09,lvl_c-00
+Read,../7A,lvl_c-00,lvl_c-06
+## don't collect b-09 berry
+#Read,../7A,lvl_b-06,lvl_c-06
+##
 
 #lvl_c-06
   11,L,J
@@ -269,7 +275,7 @@ Read,../7S,lvl_e-00b,lvl_f-00 (0)
    4,R,J,G
 #Spinner Cycle
 # can be adjusted by moving berries between 7AG and 7SHCG
-   1
+   0
 #-------------
   58,R,X
    9,R,D,C
@@ -350,4 +356,4 @@ Read,../7A,lvl_f-02,CP-01
    1,U,J
    1,O
   31
-FileTime: 7:06.564(25092)
+FileTime: 7:09.573(25269)
