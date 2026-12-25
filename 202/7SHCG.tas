@@ -63,7 +63,14 @@ Read,../7SHC,lvl_b-02e (1),lvl_b-02d
 Read,../7HC,lvl_b-02c (1),lvl_b-06
 
 #lvl_b-06
-Read,../7S,lvl_b-06,lvl_c-06 (0)
+## collect b-09 berry
+#Read,../7S,lvl_b-06,lvl_c-06 (0)
+## don't collect b-09 berry
+Read,../7S,lvl_b-06,lvl_b-09
+Read,../7A,lvl_b-09,lvl_c-00
+Read,../7S,lvl_c-00,lvl_c-06 (0)
+##
+
 
 #lvl_c-06
 Read,../7SHC,lvl_c-06,lvl_c-06c
@@ -86,7 +93,7 @@ Read,../7HC,lvl_e-00b,lvl_e-03
 #lvl_e-03
 Read,../7A,lvl_e-03,lvl_f-00
 
-#lvl_f-00 (0)
+#lvl_f-00
   78
   15,L,U,X
   10,L,C
@@ -102,4 +109,4 @@ Read,../7A,lvl_e-03,lvl_f-00
 
 #lvl_f-01
 Read,../7SHC,lvl_f-01
-FileTime: 9:12.806(32518)
+FileTime: 9:09.780(32340)
