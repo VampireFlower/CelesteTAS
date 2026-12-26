@@ -502,39 +502,37 @@ EndRepeat
    2,R
   18,R,U,X
   15,R,U,C
-   5,R
-  35,R,D
-   2,D
+   2,R
+   1
+  38,R,D
+   1,D
   14,R,X
   27,R,J
   23,R,D
   14,R,X
   28,R,J
-  20,R,U,X
-  15,R,C
-  31,R
-   9,R,J
-  14,R,X
-   7,R,J
-   8,R
-   3,R,K
-  11,R
+  18,R,U,X
+   3,R
+  15,R,X
+  29,R,D
+  11,R,J
+  14,R,Z
+   8,R,J
+  20,R
    1,R,J,G
    1,R,K,G
-   1,R
-   1
-   7,R
-   6,R,J
-   5,R
+  17,R
+   2,R,J
   40
 
 #lvl_c-01
-   7,R
+   2,R,J
+   5,R
+   1,J
+   4,R,J
    1,J
    1,K
-   4,R,K
-   1,J
-   1,R
+   1
   13,U,X
   19,R,J
   18,R,U,X
@@ -899,4 +897,4 @@ EndRepeat
   14,R,U,C
 #8BG
  135,R
-ChapterTime: 2:01.584(7152)
+ChapterTime: 2:01.567(7151)
