@@ -130,10 +130,7 @@ EndStunPause
    6,R
    1,L
   23,L,D,G
-  20,D,G
-# waste 1f
-   5,G
-  19,D,G
+  43,D,G
   18,L,D,G
    1,D,G
    1,L,D,G
@@ -142,10 +139,10 @@ EndStunPause
    1,L,G
   12,L,D
    1,L,J
-   7,L
-   4
-  15,R,Z
-   3,R,G
+   5,L
+   6
+  15,R,X
+   2,R,G
    2
    1,R,G
    1,R,J,G
@@ -161,9 +158,23 @@ EndStunPause
    3,R,D
    4,D
    9,R,X
-  13,G
-   3,D
-Repeat,25
+  14,G
+   2,D
+# Adjust speed in the second cycle for the c-alt-01 exit.
+   6,R,D,X
+   2,R,J
+   7,R
+  11,R,D,X
+  13,R,G
+   1,D
+   6,R,D,X
+   2,R,J
+   1
+   6,R
+  11,R,D,X
+  13,R,G
+   1,D
+Repeat,23
    6,R,D,X
    2,R,J
    7,R
@@ -192,7 +203,7 @@ EndRepeat
    1,S
    1,D,J
   18
-ChapterTime: 1:44.550(6150)
+ChapterTime: 1:44.465(6145)
 
 #end-cinematic
 Add 2
